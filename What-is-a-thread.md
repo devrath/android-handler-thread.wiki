@@ -51,3 +51,6 @@
   3. The thread is waiting for another thread to perform some task.
 
 ## `What is a race condition`
+* A race condition deals with `Accessing data concurrently`
+* Say there are 2 separate threads that are trying to access a variable at the same time, This will result in a race condition
+
