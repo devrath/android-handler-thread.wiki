@@ -56,3 +56,43 @@
 * Say 2 separate threads are trying to read and write the same variable, This will result in a race condition.
 
 ## `Analysis of race condition`
+
+#### `Code that might cause the race condition`
+* Consider 2 threads are accessing the Singleton instance 
+* Say the first thread tries to access it, The control comes inside the if condition since the instance is null from the thread-1
+* Before it is initialized say another thread tries to access the same Singleton instance, Now say the variable is not initialized by the first thread yet, the second thread also allows the control to enter the if condition.
+* This would be the Ideal scenario of two threads accessing the same variable at this moment.
+
+```java
+public class Singleton {
+    // Private static instance variable
+    private static Singleton instance;
+
+    // Private constructor to prevent instantiation from outside the class
+    private Singleton() { }
+
+    // Public method to get the singleton instance
+    public static Singleton getInstance() {
+        // Lazy initialization - create the instance if it doesn't exist
+        if (instance == null) {
+            instance = new Singleton();
+        }
+        return instance;
+    }
+}
+```
+#### `Making it synchronized`
+* Here by introducing the `synchronised` keyword, It will give a special `lock` object that contains a `key`.
+* When a thread tries to access the synchronized block, it will take the key and enter the block of code and thus enter execution.
+* Now at the same time another thread tries to access the synchronized block, since there is no key it cannot access the block since another earlier thread has not finished execution and has not returned the key to the lock.
+* Now once the first thread finished the execution, it returns the key back and now the second thread can access it and can enter the execution
+* This would `prevent` the `race-condition`.
+```java
+   public static synchronized Singleton getInstance() {
+        // Lazy initialization - create the instance if it doesn't exist
+        if (instance == null) {
+            instance = new Singleton();
+        }
+        return instance;
+    }
+```
