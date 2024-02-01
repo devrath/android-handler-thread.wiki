@@ -10,8 +10,25 @@
 * JVM itself works with several threads, Such as Garbage-Collector(GC) and Just-In-Time(JIT) compiler
 
 ## `Understanding the term` - `"At the same time"`
+<div align="center">
+
 <img width="700" alt="Screenshot 2024-02-01 at 6 23 55 PM" src="https://github.com/devrath/android-handler-thread/assets/1456191/905ab274-e0f6-415e-8629-fe09c51553eb">
+
+</div>
+
 
 * Consider you are writing the document and at the same time Spell check is run for the words that are written, and the print command might be invoked and you might also receive the email.
 
-_**What is happening at the CPU level here**_
+### What is happening at the CPU level here
+#### If it is a single-core
+<img width="600" alt="Screenshot 2024-02-01 at 7 29 31 PM" src="https://github.com/devrath/android-handler-thread/assets/1456191/d8c19ea8-b7c1-4d32-96f3-1bf237d89dfa">
+
+* You can observe that in a single core, actions are performed one after another synchronously, But since the actions take place so fast(ex: 5ms, 10ms), For the user it gives the feeling that all actions are happening at the same time.  
+
+#### If it is a double-core
+<img width="600" alt="Screenshot 2024-02-01 at 7 42 17 PM" src="https://github.com/devrath/android-handler-thread/assets/1456191/311c9970-86cc-4a5b-a652-ca5a0e96acbe">
+
+* In the multi-core, as you can observe multiple actions are happening at the same time distributed among two cores
+* So, On a multi-core CPU, actually things are happening at the same time :) 
+
+
