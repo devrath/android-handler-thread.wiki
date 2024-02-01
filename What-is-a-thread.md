@@ -8,3 +8,5 @@
 
 ## `Example`
 * JVM itself works with several threads, Such as Garbage-Collector(GC) and Just-In-Time(JIT) compiler
+
+## `Understanding the term` - `"At the same time"`
