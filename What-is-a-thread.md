@@ -43,4 +43,8 @@
 
 
 ## `Who is responsible for sharing the CPU`
-
+* CPU-SCHEDULER is responsible for dividing the timeline of the CPU tasks in the cores 
+* Three reasons for the scheduler to pause the thread
+  1. CPU should be shared equally among the threads.
+  2. The thread is waiting for more data(Thread doing Ip/Op , Reading/Writing).
+  3. The thread is waiting for another thread to perform some task.
