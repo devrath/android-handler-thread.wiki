@@ -7,6 +7,7 @@
 | [`Defining threads`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#defining-threads) |
 | [`Understanding the term` - `"At the same time"`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#understanding-the-term---at-the-same-time) |
 | [`What is happening at the CPU level`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#what-is-happening-at-the-cpu-level) |
+| [`Who is responsible for sharing the CPU`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#what-is-happening-at-the-cpu-level) |
 
 </div>
 
