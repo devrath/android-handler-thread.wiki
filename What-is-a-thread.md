@@ -1,13 +1,22 @@
 ![banner-3-1920x600](https://github.com/devrath/android-handler-thread/assets/1456191/94159b84-44a0-452b-a807-aab45347e7a3)
 
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [Defining threads]() |
+| [Understanding the term` - `"At the same time"]() |
+| [What is happening at the CPU level]() |
+
+</div>
+
+
 ## `Defining threads`
 * A thread is defined at the operating system level
 * It is defined as a set of instructions
 * A process consists of a pool of threads 
 * Different threads can be executed at the same time
-
-## `Example`
-* JVM itself works with several threads, Such as Garbage-Collector(GC) and Just-In-Time(JIT) compiler
+* `Ex:` JVM itself works with several threads, Such as Garbage-Collector(GC) and Just-In-Time(JIT) compiler
 
 ## `Understanding the term` - `"At the same time"`
 <div align="center">
@@ -19,7 +28,7 @@
 
 * Consider you are writing the document and at the same time Spell check is run for the words that are written, and the print command might be invoked and you might also receive the email.
 
-### What is happening at the CPU level here
+### What is happening at the CPU level
 #### If it is a single-core
 <img width="600" alt="Screenshot 2024-02-01 at 7 29 31 PM" src="https://github.com/devrath/android-handler-thread/assets/1456191/d8c19ea8-b7c1-4d32-96f3-1bf237d89dfa">
 
