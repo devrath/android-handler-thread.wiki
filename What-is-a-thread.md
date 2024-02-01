@@ -11,4 +11,5 @@
 
 ## `Understanding the term` - `"At the same time"`
 <img width="700" alt="Screenshot 2024-02-01 at 6 23 55 PM" src="https://github.com/devrath/android-handler-thread/assets/1456191/905ab274-e0f6-415e-8629-fe09c51553eb">
+
 * Consider you are writing the document and at the same time Spell check is run for the words that are written, and the print command might be invoked and you might also receive the email.
