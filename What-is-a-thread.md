@@ -8,6 +8,7 @@
 | [`Understanding the term` - `"At the same time"`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#understanding-the-term---at-the-same-time) |
 | [`What is happening at the CPU level`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#what-is-happening-at-the-cpu-level) |
 | [`Who is responsible for sharing the CPU`](https://github.com/devrath/android-handler-thread/wiki/What-is-a-thread#who-is-responsible-for-sharing-the-cpu) |
+| [`What is a race condition`]() |
 
 </div>
 
@@ -48,3 +49,5 @@
   1. CPU should be shared equally among the threads.
   2. The thread is waiting for more data(Thread doing Ip/Op , Reading/Writing).
   3. The thread is waiting for another thread to perform some task.
+
+## `What is a race condition`
