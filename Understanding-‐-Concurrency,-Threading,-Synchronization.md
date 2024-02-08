@@ -120,3 +120,30 @@ public class Singleton {
     }
 ```
 ## `Understanding the Lock Object in Synchronization`
+* For the synchronization, We will need a special object that will hold onto the key.
+* The key is available in the Object class in Java, So making it available to all the classes in the code.
+
+#### `Using the synchronized keyword on the function for the lock object`
+Here the static method uses the class as the synchronization object
+```java
+public static synchronized Singleton getInstance() {
+      if (instance == null) {
+            instance = new Singleton();
+      }
+      return instance;
+}
+```
+#### `Using the dedicated object for the synchronize`
+* Here we use the dedicated object as the key to synchronized block.
+* This is the best way to hold the synchronization whether if we are in the static context or not.
+```java
+public string init(){
+   private final Object key = new Object()
+   synchronized(key){
+       // Do some stuff
+   }
+}
+```
+
+
+
