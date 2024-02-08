@@ -12,6 +12,7 @@
 | [`Who is responsible for sharing the CPU`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#who-is-responsible-for-sharing-the-cpu) |
 | [`What is a race condition`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#what-is-a-race-condition) |
 | [`Analysis of race condition`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#analysis-of-race-condition) |
+| [`Understanding the Lock Object in Synchronization`]() |
 
 </div>
 
@@ -118,3 +119,4 @@ public class Singleton {
         return instance;
     }
 ```
+## `Understanding the Lock Object in Synchronization`
