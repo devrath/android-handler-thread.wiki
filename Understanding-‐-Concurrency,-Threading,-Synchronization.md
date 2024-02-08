@@ -134,11 +134,11 @@ public static synchronized Singleton getInstance() {
 }
 ```
 #### `Using the dedicated object for the synchronize`
-* Here we use the dedicated object as the key to synchronized block.
-* This is the best way to hold the synchronization whether if we are in the static context or not.
+* Here we use the dedicated object as the key to the synchronized block.
+* This is the best way to hold the synchronization whether we are in the static context or not.
 ```java
+private final Object key = new Object()
 public string init(){
-   private final Object key = new Object()
    synchronized(key){
        // Do some stuff
    }
