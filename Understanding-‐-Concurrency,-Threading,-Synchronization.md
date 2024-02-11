@@ -151,4 +151,9 @@ public string init(){
 _Hyperthreading (running multiple threads on a core at the “same” time) doesn't truly run them at the same time, it effectively switches between them, but with pipelining, it may seem like it's running them at the same time._
 
 ## `What is a re-entrant lock`
-
+* Say there is a `Person-class`, The `person-class` method is `getName()`.
+* And there are 2 instances of person `John` and `Sarah`.
+* The `getName()` is `synchronized` 
+* Now one of the threads is accessing `getName()` of the `John`.
+* So when the thread accesses it, It takes the key and will be using the method.
+* Now if there is call from `getName()` of `john` to `Sarah`, This is possible since the thread that holds the key is the same thread accessing the other instance also.
