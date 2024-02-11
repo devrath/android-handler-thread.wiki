@@ -160,3 +160,4 @@ _Hyperthreading (running multiple threads on a core at the “same” time) does
 * Now if there is a call from `getName()` of `john` to `Sarah`, This is possible since the thread that holds the key is the same thread accessing the other instance also.
 
 ## `What is a dead-lock`
+* Deadlock is a situation, where `T1` holds key needed by `T2` and `T2` holds key needed by `T1`
