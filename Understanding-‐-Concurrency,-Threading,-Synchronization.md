@@ -13,6 +13,7 @@
 | [`What is a race condition`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#what-is-a-race-condition) |
 | [`Analysis of race condition`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#analysis-of-race-condition) |
 | [`Understanding the Lock Object in Synchronization`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#understanding-the-lock-object-in-synchronization) |
+| [`Can a core run more than one thread`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#can-a-core-run-more-than-one-thread) |
 
 </div>
 
