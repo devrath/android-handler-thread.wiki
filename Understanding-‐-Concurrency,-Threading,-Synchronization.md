@@ -15,6 +15,7 @@
 | [`Understanding the Lock Object in Synchronization`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#understanding-the-lock-object-in-synchronization) |
 | [`Can a core run more than one thread`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#can-a-core-run-more-than-one-thread) |
 | [`What is a re-entrant lock`](https://github.com/devrath/android-handler-thread/wiki/Understanding-%E2%80%90-Concurrency,-Threading,-Synchronization#what-is-a-re-entrant-lock) |
+| [`What is a dead-lock`]() |
 
 </div>
 
@@ -156,4 +157,6 @@ _Hyperthreading (running multiple threads on a core at the “same” time) does
 * The `getName()` is `synchronized` 
 * Now one of the threads is accessing `getName()` of the `John`.
 * So when the thread accesses it, It takes the key and will be using the method.
-* Now if there is call from `getName()` of `john` to `Sarah`, This is possible since the thread that holds the key is the same thread accessing the other instance also.
+* Now if there is a call from `getName()` of `john` to `Sarah`, This is possible since the thread that holds the key is the same thread accessing the other instance also.
+
+## `What is a dead-lock`
