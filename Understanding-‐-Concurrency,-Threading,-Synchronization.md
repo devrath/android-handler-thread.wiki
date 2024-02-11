@@ -149,4 +149,5 @@ public string init(){
 ## `Can a core run more than one thread`
 _Hyperthreading (running multiple threads on a core at the “same” time) doesn't truly run them at the same time, it effectively switches between them, but with pipelining, it may seem like it's running them at the same time._
 
+## `What is a re-entrant lock`
 
