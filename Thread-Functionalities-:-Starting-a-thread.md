@@ -1,6 +1,7 @@
 * **`Starting thread`**
   * [`Starting a single thread`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-a-single-thread) 
   * [`Starting multiple threads`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-multiple-threads)
+  * [`Sleeping a thread`]()
 
 
 
@@ -35,7 +36,7 @@ Runnable is running in {My-Thread-Name}
 
 ## `Starting multiple threads`
 **Observation**
-* The order in which the runnable's execute is not guaranteed since we are not sure about the order in which the CPU executes the runnables
+* The order in which the runnable's execute is not guaranteed since we are not sure about the order in which the CPU executes the runnable`s
 
 **code**
 ```kotlin
@@ -67,6 +68,43 @@ fun main(args: Array<String>) {
 
 }
 ```
+**Output**
+```kotlin
+<---------------Start of execution--------------->
+Runnable1 is running in {My-Thread-1}
+Runnable2 is running in {My-Thread-2}
+<---------------End of execution----------------->
+```
+
+## Sleeping a thread
+
+**code**
+```kotlin
+fun main(args: Array<String>) {
+
+    println("<---------------Start of execution--------------->")
+
+    val runnable1 = Runnable {
+        println("Runnable1 has started running on {${Thread.currentThread().name}}")
+        try{
+            Thread.sleep(5000)
+        }catch (ex:Exception){
+            ex.printStackTrace()
+        }
+        println("Runnable1 has started running on {${Thread.currentThread().name}}")
+    }
+
+    val thread1 = Thread(runnable1)
+    thread1.name = "My-Thread-1"
+    thread1.start()
+
+    thread1.join()
+
+    println("<---------------End of execution----------------->")
+
+}
+```
+
 **Output**
 ```kotlin
 <---------------Start of execution--------------->
