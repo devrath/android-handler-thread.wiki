@@ -2,6 +2,7 @@
   * [`Starting a single thread`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-a-single-thread) 
   * [`Starting multiple threads`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-multiple-threads)
   * [`Sleeping a thread`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#sleeping-a-thread)
+  * [`Stopping a thread`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#sleeping-a-thread)
 
 
 
@@ -111,4 +112,65 @@ fun main(args: Array<String>) {
 Runnable1 is running in {My-Thread-1}
 Runnable2 is running in {My-Thread-2}
 <---------------End of execution----------------->
+```
+
+## `Stopping a thread`
+
+**code**
+```kotlin
+fun main(args: Array<String>) {
+
+    println("<---------------Start of execution--------------->")
+    val myRunnableClass = MyRunnableClass()
+    val myThread = Thread(myRunnableClass)
+    myThread.start()
+
+    try { Thread.sleep(5000) }catch (ex:Exception){ ex.printStackTrace() }
+
+    println("<--Requesting to stop-->")
+    myRunnableClass.requestStop()
+    println("<--Thread is stopped-->")
+
+    println("<---------------End of execution----------------->")
+
+}
+
+
+class MyRunnableClass : Runnable {
+
+    private var isStopRequested = false
+
+    fun requestStop() { synchronized(this){ isStopRequested = true } }
+
+    private fun isStopRequested() : Boolean{ synchronized(this){ return isStopRequested } }
+
+    private fun initiateSleep(long: Long){
+        try { Thread.sleep(long) }catch (ex:Exception){ ex.printStackTrace() }
+    }
+
+    override fun run() {
+        println("<---------------Runnable is running--------------->")
+        while (!isStopRequested()){
+            initiateSleep(1000)
+            println("...")
+        }
+        println("<---------------Runnable has stopped--------------->")
+    }
+
+}
+```
+
+**Output**
+```kotlin
+<---------------Start of execution--------------->
+<---------------Runnable is running--------------->
+...
+...
+...
+...
+<--Requesting to stop-->
+<--Thread is stopped-->
+<---------------End of execution----------------->
+...
+<---------------Runnable has stopped--------------->
 ```
