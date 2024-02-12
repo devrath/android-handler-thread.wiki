@@ -34,6 +34,9 @@ Runnable is running in {My-Thread-Name}
 ```
 
 ## `Starting multiple threads`
+**Observation**
+* The order in which the runnable's execute is not guaranteed since we are not sure about the order in which the CPU executes the runnables
+
 **code**
 ```kotlin
 fun main(args: Array<String>) {
