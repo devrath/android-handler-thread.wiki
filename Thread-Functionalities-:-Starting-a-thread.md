@@ -1,4 +1,4 @@
-
+## `Starting a single thread`
 **code**
 ```kotlin
 fun main(args: Array<String>) {
@@ -24,5 +24,44 @@ fun main(args: Array<String>) {
 ```kotlin
 <---------------Start of execution--------------->
 Runnable is running in {My-Thread-Name}
+<---------------End of execution----------------->
+```
+
+## `Starting a multiple threads`
+**code**
+```kotlin
+fun main(args: Array<String>) {
+
+    println("<---------------Start of execution--------------->")
+
+    val runnable1 = Runnable {
+        println("Runnable1 is running in {${Thread.currentThread().name}}")
+    }
+
+    val runnable2 = Runnable {
+        println("Runnable2 is running in {${Thread.currentThread().name}}")
+    }
+
+    val thread1 = Thread(runnable1)
+    thread1.name = "My-Thread-1"
+    val thread2 = Thread(runnable2)
+    thread2.name = "My-Thread-2"
+
+
+    thread1.start()
+    thread2.start()
+
+    thread1.join()
+    thread2.join()
+
+    println("<---------------End of execution----------------->")
+
+}
+```
+**Output**
+```kotlin
+<---------------Start of execution--------------->
+Runnable1 is running in {My-Thread-1}
+Runnable2 is running in {My-Thread-2}
 <---------------End of execution----------------->
 ```
