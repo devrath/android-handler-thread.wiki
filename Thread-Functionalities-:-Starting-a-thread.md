@@ -1,3 +1,9 @@
+* Starting thread
+  * [Starting a single thread]() 
+  * [Starting multiple threads]()
+
+
+
 ## `Starting a single thread`
 **code**
 ```kotlin
@@ -27,7 +33,7 @@ Runnable is running in {My-Thread-Name}
 <---------------End of execution----------------->
 ```
 
-## `Starting a multiple threads`
+## `Starting multiple threads`
 **code**
 ```kotlin
 fun main(args: Array<String>) {
