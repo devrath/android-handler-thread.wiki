@@ -1,6 +1,6 @@
 * **`Starting thread`**
   * [`Starting a single thread`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-a-single-thread) 
-  * [`Starting multiple threads`]()
+  * [`Starting multiple threads`](https://github.com/devrath/android-handler-thread/wiki/Thread-Functionalities-:-Starting-a-thread#starting-multiple-threads)
 
 
 
