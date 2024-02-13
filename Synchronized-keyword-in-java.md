@@ -1,4 +1,7 @@
-Java `Synchronized` block is a block of Java code that can be executed by only one thread at a time.
+* Java `Synchronized` block is a block of Java code that can be executed by only one thread at a time.
+* _**Monitor object ensures that no two threads can access a block of code, If that scenario arises, The monitor object makes it synchronised**_
+* Assume that There are two methods in a class say getter & setter methods, and both the functions are `synchronised` in the same `monitor` object. Now if one thread is trying to access one of the functions, another thread is not able to access both of the functions in the class. 
+* Also remember if two separate instances are created for two different objects and the monitor object is on the instance of the created objects, the accessibility of threads depends on the instance.
 
 ### `Here's how you can synchronize a function in Kotlin Android:`
 
