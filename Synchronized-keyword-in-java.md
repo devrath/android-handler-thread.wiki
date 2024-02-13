@@ -1,6 +1,6 @@
 Java `Synchronized` block is a block of Java code that can be executed by only one thread at a time.
 
-# `Here's how you can synchronize a function in Kotlin Android:`
+### `Here's how you can synchronize a function in Kotlin Android:`
 
 1. Using the @Synchronized annotation: `@Synchronized` `annotation` This annotation marks a method as synchronized, ensuring that only one thread can execute it at a time. It acts as a shorthand for using a synchronized block with this object as the lock.
 ```kotlin
