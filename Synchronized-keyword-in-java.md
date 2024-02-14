@@ -1,6 +1,7 @@
 * [About Synchronization](https://github.com/devrath/android-handler-thread/wiki/Synchronized-keyword-in-java#about-synchronization)
 * [How to synchronize in android using kotlin](https://github.com/devrath/android-handler-thread/wiki/Synchronized-keyword-in-java#how-to-synchronize-in-android-using-kotlin)
 * [Synchronisation: Using the class instance as monitor object](https://github.com/devrath/android-handler-thread/wiki/Synchronisation:-Using-the-class-instance-as-monitor-object)
+* [Synchronisation: Two instances using the same monitor object](https://github.com/devrath/android-handler-thread/wiki/Synchronisation:-Two-instances-using-the-same-monitor-object)
 
 
 ### `About Synchronization`
