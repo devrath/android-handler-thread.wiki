@@ -26,3 +26,5 @@ class MyClass {
     }
 }
 ```
+
+### [Synchronisation: Using the class instance as monitor object](https://github.com/devrath/android-handler-thread/wiki/Synchronisation:-Using-the-class-instance-as-monitor-object)
